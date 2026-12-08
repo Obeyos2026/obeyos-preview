@@ -1,5 +1,20 @@
 # Reel 01 — Cortisol (personal page)
 
+Status: **IDEA mode, block outline v1 (pending)**. Raheem's correction: people don't say cortisol breaks muscle; they accuse it of storing fat / making us fat (كرش الستريس). Script = blocks, each one fact + bridge.
+
+| # | Title | Fact | Bridge | ⏱ |
+|---|---|---|---|---|
+| 0 | Hook | The hormone we blame for getting fat; if it's that bad, why does the body release it every morning? | (open question) | 0–4 |
+| 1 | يعني إيه كورتيزول؟ | Body's energy/alarm hormone: pulls energy from stores, readies us for effort or pressure | It's not only at the gym | 4–12 |
+| 2 | بيعلى امتى في اليوم؟ | Peaks ~30–45 min after waking, lowest at night so we can sleep | What else raises it? | 12–20 |
+| 3 | برا الجيم | Stress, coffee (more if not used to it), long time without food, not enough sleep; all normal if it comes down | And training? | 20–33 |
+| 4 | وفي الجيم | Rises to fuel the muscles; 2–3h hard sessions → higher and slower to drop, but it drops | So when is the accusation true? | 33–46 |
+| 5 | امتى يبقى وحش؟ | Sugar analogy; when block-3 triggers are daily, it stays high → slower recovery, worse sleep, more hunger/cravings → more fat, mostly belly | So friend or enemy? | 46–62 |
+| 6 | الخلاصة | Up and down = friend; stuck high = enemy | — | 62–68 |
+| 7 | OBEYOS | Reads sleep + stress → train hard today or ease off | — | 68–74 |
+| 8 | CTA | الصبح ولا بالليل؟ | next reel | 74–78 |
+
+---
 Status: **v13 = sectioned educational version** (teleprompter `01-cortisol-teleprompter-v13.txt`). Study block removed to make room for "بيعلى امتى برا الجيم؟" (stress, coffee, long without food, not enough sleep). Section titles go on screen:
 1. يعني إيه كورتيزول؟  2. بيعلى امتى في اليوم؟  3. بيعلى امتى برا الجيم؟  4. وفي الجيم؟  5. امتى يبقى وحش؟  6. الخلاصة: صاحبنا ولا عدونا؟
 
