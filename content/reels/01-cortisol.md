@@ -1,6 +1,6 @@
 # Reel 01 — Cortisol (personal page)
 
-Status: **v16 = Raheem rehearsal read-back applied; OBEYOS close removed (his call).** File: `01-cortisol-teleprompter-v16.txt`. Trim options pending.
+Status: **v17 = v16 minus 3 repeats (chain lines, night-sleep repeat, dog repeat); study kept.** File: `01-cortisol-teleprompter-v17.txt`.
 
 Hook options: A (pick) "الكورتيزول هو اللي بيتخّنّا؟ مش بالظبط." / B "لو الكورتيزول وحش… جسمنا بيطلّعه كل يوم الصبح ليه؟" / C "كرش الستريس؟ الكورتيزول مظلوم… نص ظلم."
 
