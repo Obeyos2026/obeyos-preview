@@ -47,6 +47,8 @@ Read `references/instagram-growth.md` before writing hooks, structuring a script
    - The basics a viewer needs to follow the reel (what it is, in one line, before any claim about it).
    - Everything he has said about the topic in this conversation (his own facts and questions). Each one goes in the script, or you tell him where it went and he confirms. Never move or drop his points silently.
    - The top 3 comments a coach or a smart viewer would write ("طب لو اتمرنت ٣ ساعات؟", "والقهوة؟"). Answer them inside the script.
+   - **General first, gym second.** Explain the topic so someone who never trains gets it (what it is, why the body does it, everyday examples), then connect it to training.
+   - **Hook = his language, ≤ ~7 words, lands in 2–3s.** No written/formal verbs (e.g. no "بنتهمه"); say it like he'd say it to a friend.
    - The one question the reel answers (e.g. "الكورتيزول مفيد ولا مضر؟"), and make sure the ending answers it in one line.
    Show him this list with the flow. A script that skips an obvious question is not done.
 1. **Read** (discussion): 2–4 lines: the real hook inside the idea, the risk (generic / no payoff / sounds like an ad / debunkable), your call. Plus the beat flow and one question.
