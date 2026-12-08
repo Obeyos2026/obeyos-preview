@@ -30,7 +30,8 @@ Read `references/instagram-growth.md` before writing hooks, structuring a script
 - **HOOK (0–3s):** the belief/accusation people actually hold (check what people really say, don't assume) → flip → open question.
 - **BLOCK (~8–12s each):** one simple, interesting fact in his language + the payoff of the previous question + a **bridge** line that opens the next question ("طب…؟"). One on-screen title per block. No block repeats another block's information.
 - Every few seconds the viewer gets something new: a fact, a number, a comparison, a turn. If a block gives nothing new, cut or merge it.
-- **VERDICT:** answers the hook's question in one or two lines.
+- **TAKEAWAY first, info second.** Decide what the viewer will DO after watching (1–3 concrete actions). Every block must earn its place by explaining one action's "why". Info that doesn't serve an action moves to another reel in the series. An encyclopedia reel (all facts, action only at the end) is too long and leaves nothing to do.
+- **VERDICT:** answers the hook's question in one or two lines, then the action(s), ideally as an on-screen checklist (save-able).
 - **Product line (personal page):** max 2 lines, only as the natural consequence of the verdict.
 - **CTA:** one comment question, ideally the next reel's topic.
 - Deliver in IDEA mode as a block table: | # | عنوان على الشاشة | المعلومة | الجسر للبلوك الجاي | ⏱ |
