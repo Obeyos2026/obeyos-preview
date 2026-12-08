@@ -1,6 +1,6 @@
 # Reel 01 — Cortisol (personal page)
 
-Status: **v6 = v5 + Raheem read-back of part 1** (teleprompter `01-cortisol-teleprompter-v6.txt`). Previously: **v5 proposed** (full rewrite after Raheem's feedback: v4 felt like an OBEYOS ad, looped on itself, no real takeaway). Teleprompter: `01-cortisol-teleprompter-v5.txt` (176 words ≈ 60s).
+Status: **v7 = full read-back applied: cortisone moved right after hook, sugar analogy for "when is high bad", 3-line OBEYOS close** (teleprompter `01-cortisol-teleprompter-v7.txt`). Before: **v6 = v5 + Raheem read-back of part 1** (teleprompter `01-cortisol-teleprompter-v6.txt`). Previously: **v5 proposed** (full rewrite after Raheem's feedback: v4 felt like an OBEYOS ad, looped on itself, no real takeaway). Teleprompter: `01-cortisol-teleprompter-v5.txt` (176 words ≈ 60s).
 
 ## v5 flow
 1. Hook: cortisol we fear in the gym → doctors prescribe it as medicine (open loop).
