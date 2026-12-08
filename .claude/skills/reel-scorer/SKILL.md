@@ -37,9 +37,11 @@ Purpose: learn how Instagram distributes OUR reels by predicting numbers before 
 - avg_watch_pct (average watch time ÷ duration)
 - sends_per_1k_reach, saves_per_1k_reach, likes_per_1k_reach, comments_per_1k_reach
 - non_follower_reach_pct
-- views_tier: low / mid / high **relative to this account's median** (unknown until calibrated; start from the rubric)
+- views_multiple: predicted views ÷ account median (e.g. 0.6×, 1×, 3×) and views_rank within the batch (unknown until calibrated; start from the rubric)
 
-Starting heuristics (to be replaced by our own calibration after ~10 reels):
+**Calibrated baselines — OBEYOS account (backtest #1, n=9, Dec 2026):** views median ~390 · skip rate median ~68% (best 51%) · avg watch ~20% of length (best ~24%, i.e. 10–12s on a 50s reel) · saves ≈0 except educational formats. Predict relative to these, not generic benchmarks. Educational tier-list format ≈3–4× median views; product/build-in-public reels ≈0.6–1× median. Story/character skits can beat a weak hook. For reach under ~500, judge sends/comments as absolute counts (<5 = noise); "comment INVITE" inflates comments. Personal page: no baseline yet; build one with its own backtest.
+
+Starting heuristics (generic; overridden by the baselines above):
 - H ≤4 → skip rate high; H ≥8 → skip rate low for the account.
 - Avg watch % falls with length: hold the bar higher for reels >45s.
 - S ≥8 is the main path to high non-follower reach.
