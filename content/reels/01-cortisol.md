@@ -1,5 +1,25 @@
 # Reel 01 — Cortisol (personal page)
 
+Status: **v5 proposed** (full rewrite after Raheem's feedback: v4 felt like an OBEYOS ad, looped on itself, no real takeaway). Teleprompter: `01-cortisol-teleprompter-v5.txt` (176 words ≈ 60s).
+
+## v5 flow
+1. Hook: cortisol we fear in the gym → doctors prescribe it as medicine (open loop).
+2. Myth: people cap workouts at an hour "so cortisol doesn't break muscle".
+3. Why it rises: mobilizes energy for the muscles + calms inflammation → that's why cortisone (corticosteroid medicine) is a version of it. Drops after training.
+4. Proof: West & Phillips 2012: more cortisol during training ↔ slightly more muscle gain, not less.
+5. Twist: same medicine taken for long periods → muscle loss. Rise and fall = helps; always high = breaks us down. Rule: أي حاجة بتزيد عن حدها بتنقلب لضدها.
+6. Real info: what keeps it high = not a 70-min workout; 4h sleep → next-evening cortisol ~a third higher (Leproult 1997); all-day stress; eating far below needs.
+7. Takeaway: instead of watching the gym clock, watch our sleep.
+8. CTA: الصبح ولا بالليل؟ comments → next reel.
+
+## Changes v4 → v5
+- Removed the OBEYOS section completely (personal page, cortisol only).
+- Fixed the contradiction: study line now says "طلّع كورتيزول أكتر وهما بيتمرنوا" (the acute rise), not "علي بعد التمرين".
+- Water example replaced by cortisone (it's cortisol itself → stronger proof of the "too much flips" rule). Water line kept in reserve if Raheem wants it back.
+- Added the actual takeaway: what really keeps cortisol high.
+
+---
+## v4 (superseded) below
 Status: v4 proposed, waiting for Raheem's read-back. Teleprompter: `01-cortisol-teleprompter-v4.txt` (196 words ≈ 65s at 3 words/sec).
 
 ## Story arc

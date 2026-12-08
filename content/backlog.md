@@ -6,4 +6,4 @@
 3. Debunk + format-remake reels: Raheem sends Instagram links.
 
 ## OBEYOS page
-- (empty)
+- **الجيم مش هو اللي بيعلّي الكورتيزول… النوم هو.** Show a real day: 4h sleep → ZEAL verdict BUILD/REST vs a full night → READY/PEAK. Product proof, not an ad. (Spun off from Reel 01 so the personal reel stays ad-free.)
