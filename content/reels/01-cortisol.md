@@ -1,5 +1,27 @@
 # Reel 01 — Cortisol (personal page)
 
+Status: **IDEA mode, full block outline v2 (no length limit yet, cap 3 min; trim after agreement)**.
+
+| # | Title | Fact(s) | Bridge |
+|---|---|---|---|
+| 0 | Hook | The hormone we blame for making us fat (كرش الستريس). If it's that bad, why does the body release it every morning? | — |
+| 1 | يعني إيه كورتيزول؟ | Made by the adrenal glands above the kidneys when the brain senses pressure; alarm/energy hormone | What does it do? |
+| 2 | بيعمل إيه؟ | Pulls energy from stores (raises blood sugar), keeps us alert, calms inflammation | When does it rise? |
+| 3 | الساعة البيولوجية | Highest ~30–45 min after waking (wake-up boost), lowest at night so we can sleep | What else raises it? |
+| 4 | برا الجيم | Stress (work, exams, even thinking about a problem), coffee (less if used to it), long time without food, short sleep, being sick. Normal if it comes down | And training? |
+| 5 | في الجيم | Light/short session: barely moves. Hard/long: rises more; 2–3h → higher and slower to drop. Back to normal within hours | Does that hurt muscle? |
+| 6 | (optional) الستادي | 56 people, 12 weeks: bigger cortisol rise in training ≠ less muscle (slightly more) | So when is it bad? |
+| 7 | تهمة التخن | Stuck high → more hunger + cravings for sugar/fat → fat stored more around the belly. But it doesn't make fat out of thin air: still needs eating more than we burn | What else happens when it's stuck high? |
+| 8 | لما يفضل عالي | Slower recovery, bad sleep (high at night), muscle breakdown over time, weaker immunity. Rule: أي حاجة بتزيد عن حدها… | What keeps it stuck high? |
+| 9 | إيه اللي بيخليه عالي على طول؟ | Block-4 triggers every day: chronic stress, short sleep, big calorie deficit, hard training daily without rest. Not one long workout | How do we keep it a friend? |
+| 10 | إزاي نخليه صاحبنا | Sleep enough, eat enough, rest days, coffee early in the day not late | — |
+| 11 | الخلاصة | Up and down = friend. Stuck high = enemy | — |
+| 12 | OBEYOS | Reads sleep + stress → train hard today or ease off | — |
+| 13 | CTA | الصبح ولا بالليل؟ → next reel | — |
+
+Estimated full length ≈ 2:15–2:45. Trim after Raheem agrees on content.
+
+---
 Status: **IDEA mode, block outline v1 (pending)**. Raheem's correction: people don't say cortisol breaks muscle; they accuse it of storing fat / making us fat (كرش الستريس). Script = blocks, each one fact + bridge.
 
 | # | Title | Fact | Bridge | ⏱ |

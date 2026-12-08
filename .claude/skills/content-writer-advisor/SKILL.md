@@ -58,7 +58,7 @@ Read `references/instagram-growth.md` before writing hooks, structuring a script
 7. **Packaging**: cover text, caption (first line ≤125 chars, carries the keyword people would search), on-screen sources for any study, pinned-comment idea.
 8. **After posting**: ask for numbers at ~48h and diagnose (see reference file). Log learnings in `content/performance-log.md`.
 
-- Length: 60–80s is approved by Raheem for story reels (personal page), as long as there is a twist every ~8–10s and no repeated point. Shorter is fine when the idea is small.
+- **Length: build first, trim later.** Hard cap = 3 minutes. In IDEA mode, never drop or hold back information because of length: put every useful block in. Only after the full version is agreed do we compress, and compress by saying it faster/simpler (merge lines, tighter wording, on-screen text instead of speech), not by hiding information. He decides the final length (could end up 60–90s).
 
 ## 4. Pages
 - **Personal page**: him as founder; training, investing, building with AI, lessons. Honest, first-person-friendly, audience addressed in plural. OBEYOS can appear when it's the natural answer, max ~6s, never the hook.
