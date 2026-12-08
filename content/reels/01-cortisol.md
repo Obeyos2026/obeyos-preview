@@ -1,6 +1,6 @@
 # Reel 01 — Cortisol (personal page)
 
-Status: **v19 = option A + Raheem rehearsal read-back.** File: `01-cortisol-teleprompter-v19.txt`.
+Status: **v20 = v19 + clear adrenaline vs cortisol roles, missing link (body treats work/fights/training like the dog), supplements block (ashwagandha, after basics, ask a doctor).** File: `01-cortisol-teleprompter-v20.txt`.
 On-screen checklist at the end: ✅ نوم كفاية ✅ قهوة قبل الضهر ✅ أيام راحة
 Moved out of this reel (available for later reels): body clock (morning peak / night low) + hook line 2 "جسمنا بيطلّعه كل يوم الصبح ليه؟", adrenaline detail, other triggers (long without food, being sick), study (56 people), sugar/diabetes analogy, muscle breakdown + immunity.
 
