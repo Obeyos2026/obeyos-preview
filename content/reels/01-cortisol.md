@@ -1,6 +1,6 @@
 # Reel 01 — Cortisol (personal page)
 
-Status: **v14 under block-by-block review.** Feedback so far: hook too long + "بنتهمه" not his language; block 1 approved ("حلو قوي"); block 2 too gym-focused too early → rewritten as general stress response (dog chasing us → deadline/fight with boss; body reacts the same). Gym link waits until block 5.
+Status: **v15 = v14 + hook A+B, general block 2 (dog → deadline), block 4 no longer repeats stress, no "تهمة/متهم" wording.** Files: `01-cortisol-draft-v15-blocks.txt`, `01-cortisol-teleprompter-v15.txt`.
 
 Hook options: A (pick) "الكورتيزول هو اللي بيتخّنّا؟ مش بالظبط." / B "لو الكورتيزول وحش… جسمنا بيطلّعه كل يوم الصبح ليه؟" / C "كرش الستريس؟ الكورتيزول مظلوم… نص ظلم."
 
