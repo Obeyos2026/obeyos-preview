@@ -1,8 +1,8 @@
 # Reel 01 — Cortisol (personal page)
 
-Status: **v9 rejected** (hook unclear: "ساعة" ambiguous; script jumps to "why does it rise" before establishing that it rises). Back to discussing the SPINE before any rewrite. Rule learned: every line must answer the question the line before it raised; never use a term/idea before introducing it.
+Status: **v10 written on the agreed spine** (teleprompter `01-cortisol-teleprompter-v10.txt`). Earlier: **v9 rejected** (hook unclear: "ساعة" ambiguous; script jumps to "why does it rise" before establishing that it rises). Back to discussing the SPINE before any rewrite. Rule learned: every line must answer the question the line before it raised; never use a term/idea before introducing it.
 
-## Proposed spine (pending Raheem's OK)
+## Agreed spine
 1. Hook (Raheem's original, confirmed earlier): الكورتيزول اللي بيخوّفونا منه؟ ده أصلًا مفيد لينا.
 2. Who scares us: البعبع بتاع الجيم → "الورك أوت ما يزيدش عن ساعة، أحسن الكورتيزول يعلى".
 3. Does it rise? Yes, during training, and that's normal.
