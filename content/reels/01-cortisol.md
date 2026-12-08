@@ -1,5 +1,10 @@
 # Reel 01 — Cortisol (personal page)
 
+Status: **v18 = option A (takeaway-first): "3 حاجات تخلي الكورتيزول صاحبنا"** — file `01-cortisol-teleprompter-v18-A.txt`. v17 (encyclopedia version, ~2:30) kept as source material.
+On-screen checklist at the end: ✅ نوم كفاية ✅ قهوة قبل الضهر ✅ أيام راحة
+Moved out of this reel (available for later reels): body clock (morning peak / night low) + hook line 2 "جسمنا بيطلّعه كل يوم الصبح ليه؟", adrenaline detail, other triggers (long without food, being sick), study (56 people), sugar/diabetes analogy, muscle breakdown + immunity.
+
+---
 Status: **v17 = v16 minus 3 repeats (chain lines, night-sleep repeat, dog repeat); study kept.** File: `01-cortisol-teleprompter-v17.txt`.
 
 Hook options: A (pick) "الكورتيزول هو اللي بيتخّنّا؟ مش بالظبط." / B "لو الكورتيزول وحش… جسمنا بيطلّعه كل يوم الصبح ليه؟" / C "كرش الستريس؟ الكورتيزول مظلوم… نص ظلم."
