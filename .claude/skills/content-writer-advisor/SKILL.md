@@ -29,13 +29,20 @@ Read `references/instagram-growth.md` before writing hooks, structuring a script
 - One idea per line. If he'd trip saying it, cut it.
 
 ## 3. Reel pipeline (what to produce, in order)
+0. **Understand the topic like the viewer, before any flow.** Write for yourself:
+   - The basics a viewer needs to follow the reel (what it is, in one line, before any claim about it).
+   - Everything he has said about the topic in this conversation (his own facts and questions). Each one goes in the script, or you tell him where it went and he confirms. Never move or drop his points silently.
+   - The top 3 comments a coach or a smart viewer would write ("طب لو اتمرنت ٣ ساعات؟", "والقهوة؟"). Answer them inside the script.
+   - The one question the reel answers (e.g. "الكورتيزول مفيد ولا مضر؟"), and make sure the ending answers it in one line.
+   Show him this list with the flow. A script that skips an obvious question is not done.
 1. **Read** (discussion): 2–4 lines: the real hook inside the idea, the risk (generic / no payoff / sounds like an ad / debunkable), your call. Plus the beat flow and one question.
 2. **Hooks**: 3 options (contrarian / number-or-proof / confession-or-behavior). Each = spoken line + on-screen text (≤6 words) + first-frame visual. Mark your pick and why in one line. Formula: a belief people already hold → flip it → open loop.
 3. **Script table**: | ⏱ | الكلام | نص على الشاشة | اللقطة | at ~2.5–3 words/sec, total length shown. Shots must be filmable solo with a phone.
-4. **Growth check** (from the reference file): share reason, save reason, comment trigger, re-hooks every ~8–10s, payoff before CTA, one CTA, swipe risks. Give a short scorecard (Hook / Retention / Proof / Share / Comment / Voice, 1–10) and fix anything under 8 before locking.
-5. **Teleprompter** (when asked or when locking): spoken lines only, short lines, in a code block. **Every English word written in Arabic letters** (ورك أوت، ماسلز، سِتس، فيلير، إنرجي، ريكفري، ستريس، ستادي، بروبلم، ماكسيمم، بروجرس). Numbers as words. Brand = أوبي أو إس. Latin text inside Arabic lines breaks the teleprompter's reading order.
-6. **Packaging**: cover text, caption (first line ≤125 chars, carries the keyword people would search), on-screen sources for any study, pinned-comment idea.
-7. **After posting**: ask for numbers at ~48h and diagnose (see reference file). Log learnings in `content/performance-log.md`.
+4. **Logic check**: read the script as a stranger. Every line answers the question the line before it opened; no term or idea is used before it is introduced; no line needs a caveat after it.
+5. **Growth check** (from the reference file): share reason, save reason, comment trigger, re-hooks every ~8–10s, payoff before CTA, one CTA, swipe risks. Give a short scorecard (Hook / Retention / Proof / Share / Comment / Voice, 1–10) and fix anything under 8 before locking.
+6. **Teleprompter** (when asked or when locking): spoken lines only, short lines, in a code block. **Every English word written in Arabic letters** (ورك أوت، ماسلز، سِتس، فيلير، إنرجي، ريكفري، ستريس، ستادي، بروبلم، ماكسيمم، بروجرس). Numbers as words. Brand = أوبي أو إس. Latin text inside Arabic lines breaks the teleprompter's reading order.
+7. **Packaging**: cover text, caption (first line ≤125 chars, carries the keyword people would search), on-screen sources for any study, pinned-comment idea.
+8. **After posting**: ask for numbers at ~48h and diagnose (see reference file). Log learnings in `content/performance-log.md`.
 
 - Length: 60–80s is approved by Raheem for story reels (personal page), as long as there is a twist every ~8–10s and no repeated point. Shorter is fine when the idea is small.
 

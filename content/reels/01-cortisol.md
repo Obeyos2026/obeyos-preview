@@ -1,5 +1,10 @@
 # Reel 01 — Cortisol (personal page)
 
+Status: **v12 = new angle, written from scratch**: "نفهم الكورتيزول: مفيد ولا مضر؟" (teleprompter `01-cortisol-teleprompter-v12.txt`). Covers Raheem's points: daily rhythm (morning up / night down), coffee, long 2–3h sessions, when it's harmful, what keeps it high. Ends by answering the question: يعلى وينزل = صاحبنا، يفضل عالي = عدونا.
+
+Earlier versions below are superseded.
+
+---
 Status: **v11: study line states only what it proves; sleep line = "كفايتنا من النوم" (no 4h)** (teleprompter `01-cortisol-teleprompter-v11.txt`). Earlier: **v10 (teleprompter `01-cortisol-teleprompter-v10.txt`). Earlier: **v9 rejected** (hook unclear: "ساعة" ambiguous; script jumps to "why does it rise" before establishing that it rises). Back to discussing the SPINE before any rewrite. Rule learned: every line must answer the question the line before it raised; never use a term/idea before introducing it.
 
 ## Agreed spine
