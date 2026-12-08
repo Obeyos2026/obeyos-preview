@@ -1,6 +1,6 @@
 # Reel 01 — Cortisol (personal page)
 
-Status: **v15 = v14 + hook A+B, general block 2 (dog → deadline), block 4 no longer repeats stress, no "تهمة/متهم" wording.** Files: `01-cortisol-draft-v15-blocks.txt`, `01-cortisol-teleprompter-v15.txt`.
+Status: **v16 = Raheem rehearsal read-back applied; OBEYOS close removed (his call).** File: `01-cortisol-teleprompter-v16.txt`. Trim options pending.
 
 Hook options: A (pick) "الكورتيزول هو اللي بيتخّنّا؟ مش بالظبط." / B "لو الكورتيزول وحش… جسمنا بيطلّعه كل يوم الصبح ليه؟" / C "كرش الستريس؟ الكورتيزول مظلوم… نص ظلم."
 
