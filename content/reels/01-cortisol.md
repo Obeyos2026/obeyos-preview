@@ -1,5 +1,9 @@
 # Reel 01 — Cortisol (personal page)
 
+Status: **v13 = sectioned educational version** (teleprompter `01-cortisol-teleprompter-v13.txt`). Study block removed to make room for "بيعلى امتى برا الجيم؟" (stress, coffee, long without food, not enough sleep). Section titles go on screen:
+1. يعني إيه كورتيزول؟  2. بيعلى امتى في اليوم؟  3. بيعلى امتى برا الجيم؟  4. وفي الجيم؟  5. امتى يبقى وحش؟  6. الخلاصة: صاحبنا ولا عدونا؟
+
+---
 Status: **v12 = new angle, written from scratch**: "نفهم الكورتيزول: مفيد ولا مضر؟" (teleprompter `01-cortisol-teleprompter-v12.txt`). Covers Raheem's points: daily rhythm (morning up / night down), coffee, long 2–3h sessions, when it's harmful, what keeps it high. Ends by answering the question: يعلى وينزل = صاحبنا، يفضل عالي = عدونا.
 
 Earlier versions below are superseded.
