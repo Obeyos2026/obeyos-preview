@@ -1,6 +1,6 @@
 # Reel 01 — Cortisol (personal page)
 
-Status: **v10 written on the agreed spine** (teleprompter `01-cortisol-teleprompter-v10.txt`). Earlier: **v9 rejected** (hook unclear: "ساعة" ambiguous; script jumps to "why does it rise" before establishing that it rises). Back to discussing the SPINE before any rewrite. Rule learned: every line must answer the question the line before it raised; never use a term/idea before introducing it.
+Status: **v11: study line states only what it proves; sleep line = "كفايتنا من النوم" (no 4h)** (teleprompter `01-cortisol-teleprompter-v11.txt`). Earlier: **v10 (teleprompter `01-cortisol-teleprompter-v10.txt`). Earlier: **v9 rejected** (hook unclear: "ساعة" ambiguous; script jumps to "why does it rise" before establishing that it rises). Back to discussing the SPINE before any rewrite. Rule learned: every line must answer the question the line before it raised; never use a term/idea before introducing it.
 
 ## Agreed spine
 1. Hook (Raheem's original, confirmed earlier): الكورتيزول اللي بيخوّفونا منه؟ ده أصلًا مفيد لينا.

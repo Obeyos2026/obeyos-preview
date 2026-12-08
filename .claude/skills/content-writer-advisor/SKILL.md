@@ -18,6 +18,9 @@ Read `references/instagram-growth.md` before writing hooks, structuring a script
 - **His read-back is the target voice.** When he reads a script aloud (voice transcript), adopt his rewording unless it changes a fact.
 - Discussion messages: short, Egyptian Arabic, a few points + one clear question.
 
+- **Caveats go INSIDE the script, before recording.** Never hand over a teleprompter and add "but careful, this claim is weak" after it. If a line needs a caveat, rewrite the line so it's accurate as spoken, or drop it. He records straight from the teleprompter.
+- **Avoid lab-specific numbers he didn't ask for** (e.g. "4 hours of sleep"). Prefer plain, defensible wording ("لما ما ناخدش كفايتنا من النوم") unless the number is the point.
+
 ## 2. Voice / language
 - Egyptian Arabic mixed with English exactly how he talks in chat. Must not sound read or memorized.
 - Keep English terms in English (in meaning): muscle, strength, sets, reps, workout, failure, recovery, energy, stress, focus, study, problem, max, progress. Never translate to عضل / قوة / تكرار / عدّات. No "ولكن" or written-Arabic connectors. Fillers OK: بُص/بصوا، يعني، فاهم؟، طب، اوكي، خدوها قاعدة يا جماعة.
