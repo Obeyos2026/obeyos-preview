@@ -1,5 +1,20 @@
 # Reel 01 — Cortisol (personal page)
 
+Status: **v9 rejected** (hook unclear: "ساعة" ambiguous; script jumps to "why does it rise" before establishing that it rises). Back to discussing the SPINE before any rewrite. Rule learned: every line must answer the question the line before it raised; never use a term/idea before introducing it.
+
+## Proposed spine (pending Raheem's OK)
+1. Hook (Raheem's original, confirmed earlier): الكورتيزول اللي بيخوّفونا منه؟ ده أصلًا مفيد لينا.
+2. Who scares us: البعبع بتاع الجيم → "الورك أوت ما يزيدش عن ساعة، أحسن الكورتيزول يعلى".
+3. Does it rise? Yes, during training, and that's normal.
+4. Why: mobilizes energy so muscles can lift; drops after training.
+5. Proof: study, 56 people, 12 weeks → more cortisol during training ↔ slightly more muscle.
+6. When is it bad? Like blood sugar: up and down = normal; always high = diabetes. Always-high cortisol → slower recovery, worse sleep, muscle breakdown. خدوها قاعدة: أي حاجة بتزيد عن حدها بتنقلب لضدها.
+7. What keeps it high: 4h sleep (+~1/3 next evening), all-day stress, eating far too little. Not a workout passing an hour.
+8. Takeaway: watch sleep and stress, not the gym clock.
+9. OBEYOS: 2 lines.
+10. CTA: الصبح ولا بالليل؟
+
+---
 Status: **v9: new hook (no cortisone at all), "امتى يبقى وحش" replaces "ملاك؟"** (teleprompter `01-cortisol-teleprompter-v9.txt`). Before: **v8 = LOCK CANDIDATE: rule line back (no water), repeats removed** (teleprompter `01-cortisol-teleprompter-v8.txt`). Before: **v7 = full read-back applied: cortisone moved right after hook, sugar analogy for "when is high bad", 3-line OBEYOS close** (teleprompter `01-cortisol-teleprompter-v7.txt`). Before: **v6 = v5 + Raheem read-back of part 1** (teleprompter `01-cortisol-teleprompter-v6.txt`). Previously: **v5 proposed** (full rewrite after Raheem's feedback: v4 felt like an OBEYOS ad, looped on itself, no real takeaway). Teleprompter: `01-cortisol-teleprompter-v5.txt` (176 words ≈ 60s).
 
 ## v5 flow
