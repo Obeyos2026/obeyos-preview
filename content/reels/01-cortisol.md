@@ -1,6 +1,6 @@
 # Reel 01 — Cortisol (personal page)
 
-Status: **IDEA mode, full block outline v2 (no length limit yet, cap 3 min; trim after agreement)**.
+Status: **Full script v14 written from the agreed block outline (study kept)**: `01-cortisol-draft-v14-blocks.txt` (with block titles) + `01-cortisol-teleprompter-v14.txt` (spoken only). Next: Raheem edits in IDEA mode, then rehearsal, then trim.
 
 | # | Title | Fact(s) | Bridge |
 |---|---|---|---|
