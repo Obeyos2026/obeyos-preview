@@ -1,6 +1,6 @@
 # Reel 01 — Cortisol (personal page)
 
-Status: **v21 IDEA mode — new chatty angle after recording v20 (dog example felt weak, setup was poor).** Raheem's flow: mystery hook ("مظلوم وواخد لقب") → cortisol called "stress hormone" but its main job is energy → body can't tell pressures apart → why the label stuck → problem = stuck high (like sugar) → how to control (sleep first; audience loves sleep) → supplements (L-theanine reel = his top supplement reel) → comment CTA. No dog.
+Status: **v21 full draft written (chatty, mystery hook).** File: `01-cortisol-teleprompter-v21.txt`. Earlier: v21 IDEA outline.
 Fact guard: don't say "it's NOT the stress hormone" — it is the main stress hormone; say its main job is energy and stress is just one of the things that raise it.
 
 | # | Block | Info | Bridge |
