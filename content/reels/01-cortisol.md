@@ -1,6 +1,6 @@
 # Reel 01 — Cortisol (personal page)
 
-Status: **v21 full draft written (chatty, mystery hook).** File: `01-cortisol-teleprompter-v21.txt`. Earlier: v21 IDEA outline.
+Status: **v22 = v21 + read-back of part 1 (energy line split, his examples, bridge "امتى صاحبنا وامتى يقلب علينا").** File: `01-cortisol-teleprompter-v22.txt`.
 Fact guard: don't say "it's NOT the stress hormone" — it is the main stress hormone; say its main job is energy and stress is just one of the things that raise it.
 
 | # | Block | Info | Bridge |
