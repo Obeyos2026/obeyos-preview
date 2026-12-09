@@ -1,5 +1,20 @@
 # Reel 01 — Cortisol (personal page)
 
+Status: **v21 IDEA mode — new chatty angle after recording v20 (dog example felt weak, setup was poor).** Raheem's flow: mystery hook ("مظلوم وواخد لقب") → cortisol called "stress hormone" but its main job is energy → body can't tell pressures apart → why the label stuck → problem = stuck high (like sugar) → how to control (sleep first; audience loves sleep) → supplements (L-theanine reel = his top supplement reel) → comment CTA. No dog.
+Fact guard: don't say "it's NOT the stress hormone" — it is the main stress hormone; say its main job is energy and stress is just one of the things that raise it.
+
+| # | Block | Info | Bridge |
+|---|---|---|---|
+| 0 | Hook | فيه هرمون في جسمنا مظلوم… واخد لقب مش بتاعه | (who?) |
+| 1 | The label | الكورتيزول = "هرمون التوتر"؛ شغلته الأساسية الطاقة: بيصحّينا الصبح ويدّينا طاقة وقت أي ضغط | طب ليه اللقب ده؟ |
+| 2 | Any pressure | ديدلاين، خناقة، قلق، قلة نوم، تمرين تقيل… الجسم شايفهم كلهم ضغط → كورتيزول | ليه التوتر بالذات؟ |
+| 3 | Why the label stuck | التوتر أكتر ضغط عايشين فيه طول اليوم | طب المشكلة فين؟ |
+| 4 | The problem | زي السكر: يعلى وينزل طبيعي؛ يفضل عالي → نوم بايظ، جوع ونفس للمسكّر/الكرش، ريكفري أبطأ | نتحكم فيه إزاي؟ |
+| 5 | Control | نوم كفاية وفي ميعاد ثابت · قهوة قبل الضهر · أيام راحة · نأكل كفاية | والمكملات؟ |
+| 6 | Supplements | أشواجاندا (أبحاث بتنزّل الكورتيزول ~8 أسابيع؛ نسأل دكتور: غدة/كبد/حمل) · ال-ثيانين (هدوء من غير نوم) · الباقي أدلته ضعيفة · بعد الأساسيات مش بدالها | — |
+| 7 | CTA | عايزين ريل عن النوم؟ قولولي في الكومنتس | next reel |
+
+---
 Status: **v20 = v19 + clear adrenaline vs cortisol roles, missing link (body treats work/fights/training like the dog), supplements block (ashwagandha, after basics, ask a doctor).** File: `01-cortisol-teleprompter-v20.txt`.
 On-screen checklist at the end: ✅ نوم كفاية ✅ قهوة قبل الضهر ✅ أيام راحة
 Moved out of this reel (available for later reels): body clock (morning peak / night low) + hook line 2 "جسمنا بيطلّعه كل يوم الصبح ليه؟", adrenaline detail, other triggers (long without food, being sick), study (56 people), sugar/diabetes analogy, muscle breakdown + immunity.
