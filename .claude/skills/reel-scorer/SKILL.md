@@ -14,7 +14,9 @@ Purpose: learn how Instagram distributes OUR reels by predicting numbers before 
 4. **Predict numbers, not vibes.** Every rubric score must map to predicted metrics with a range.
 5. **Save before posting.** Write `content/scoring/predictions.jsonl` (one JSON per reel) and commit it. The commit time proves the prediction was blind.
 
-## Inputs to collect
+## Inputs to collect (non-negotiable)
+- **The actual video file, watched**: view the frames at 0.0s, 0.5s, 1s, 2s, 3s and one per cut yourself. No frames viewed = no score (mark `insufficient_input`). Backtest #2 proved that scoring from captions/transcripts alone predicts nothing on the personal page.
+- A proper transcript (Whisper small or better for Egyptian Arabic; tiny/base output is unusable).
 - Video → duration, cut timestamps (scene change > 0.3), frames at 1 fps, on-screen text per second (OCR), transcript with timestamps (whisper).
 - First 3 seconds described precisely: what is on screen at 0.0s, first spoken words, first on-screen text, motion or not.
 - Caption first line, CTA type (comment keyword, question, none), hashtags, page (personal / OBEYOS), language, posting time.
@@ -39,7 +41,7 @@ Purpose: learn how Instagram distributes OUR reels by predicting numbers before 
 - non_follower_reach_pct
 - views_multiple: predicted views ÷ account median (e.g. 0.6×, 1×, 3×) and views_rank within the batch (unknown until calibrated; start from the rubric)
 
-**Calibrated baselines — OBEYOS account (backtest #1, n=9, Dec 2026):** views median ~390 · skip rate median ~68% (best 51%) · avg watch ~20% of length (best ~24%, i.e. 10–12s on a 50s reel) · saves ≈0 except educational formats. Predict relative to these, not generic benchmarks. Educational tier-list format ≈3–4× median views; product/build-in-public reels ≈0.6–1× median. Story/character skits can beat a weak hook. For reach under ~500, judge sends/comments as absolute counts (<5 = noise); "comment INVITE" inflates comments. Personal page: no baseline yet; build one with its own backtest.
+**Calibrated baselines — OBEYOS account (backtest #1, n=9, Dec 2026):** views median ~390 · skip rate median ~68% (best 51%) · avg watch ~20% of length (best ~24%, i.e. 10–12s on a 50s reel) · saves ≈0 except educational formats. Predict relative to these, not generic benchmarks. Educational tier-list format ≈3–4× median views; product/build-in-public reels ≈0.6–1× median. Story/character skits can beat a weak hook. For reach under ~500, judge sends/comments as absolute counts (<5 = noise); "comment INVITE" inflates comments. **Personal page (raheem_bedair, backtest #2, n=10, Dec 2026):** views median ~1,860 (p25 ~930, p75 ~2,770) · skip median ~54% · winners: skip 24–36%, avg watch 18–29s; flops: skip 67–70%, 7–8s. Under-the-radar supplement explainers and personal/entertainment reels outperformed gym-exercise tips (0.2–0.3× median). Predicting from text alone failed (rank ρ≈0); predict mainly from the first 3s as seen on video.
 
 Starting heuristics (generic; overridden by the baselines above):
 - H ≤4 → skip rate high; H ≥8 → skip rate low for the account.
